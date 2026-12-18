@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 638aaac7076b5de4f8dee4823d2a6c1c, type: 3}
+  m_Name: WindowsConfig
+  m_EditorClassIdentifier: UnityMVP.WindowSystem::UnityMVP.WindowSystem.WindowsConfig
+  _prefabs:
+  - {fileID: 5800638294970092296, guid: 8d841fd3d8a27c2488c1647937009fe8, type: 3}
+  - {fileID: 7281548704693642542, guid: 92fc9951841b46040a3f1b761203a19b, type: 3}
+  - {fileID: 400348362834851729, guid: 2f0f6216feb5a8b41b16771e7b65300b, type: 3}
+  - {fileID: 1052277622546034156, guid: 53354d2cdb0616d4692407cdce1bb788, type: 3}
