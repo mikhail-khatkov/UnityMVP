@@ -1,0 +1,17 @@
+{
+    "name": "UnityMVP.WindowSystem",
+    "rootNamespace": "UnityMVP.WindowSystem",
+    "references": [
+        "VContainer",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
